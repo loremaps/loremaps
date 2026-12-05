@@ -31,7 +31,7 @@ export function createFantasyMap(container: HTMLElement, def: MapDefinition): L.
   map.setMaxBounds(rc.bounds.pad(0.1));
   map.fitBounds(rc.bounds);
 
-  L.tileLayer(`${def.image.tilesUrl}/{z}/{x}/{y}.png`, {
+  L.tileLayer(`${def.image.tilesUrl}/{z}/{x}/{y}.${def.image.tileFormat ?? 'png'}`, {
     noWrap: true,
     bounds: rc.bounds,
     maxNativeZoom: rc.zoom,
@@ -52,7 +52,8 @@ export function createFantasyMap(container: HTMLElement, def: MapDefinition): L.
   /** Which layer a POI came from, for the `poi_*` events. */
   const poiLayerOf = new Map<string, string>();
 
-  async function openPoi(name: string): Promise<void> {
+  /** `name` is what the visitor clicked; `page` is the article title to load for it. */
+  async function openPoi(name: string, page = name): Promise<void> {
     panel.open(name);
     track('poi_open', { poi_name: name, poi_layer: poiLayerOf.get(name) ?? '', map_id: def.id });
     if (!provider) {
@@ -61,12 +62,12 @@ export function createFantasyMap(container: HTMLElement, def: MapDefinition): L.
     }
     panel.setLoading();
     try {
-      const article = await provider.load(name);
+      const article = await provider.load(page);
       panel.open(article.title);
       panel.setContent(article.element, readMoreLink(article.externalUrl));
       track('poi_view', { poi_name: article.title, map_id: def.id });
     } catch (err) {
-      panel.setContent(errorView(name, provider, err));
+      panel.setContent(errorView(name, page, provider, err));
       track('poi_content_missing', { poi_name: name, map_id: def.id });
       trackError('poi_content', err instanceof Error ? err.message : String(err), false);
     }
@@ -136,9 +137,10 @@ export function createFantasyMap(container: HTMLElement, def: MapDefinition): L.
       onEachFeature: (feature, layer) => {
         const name: string | undefined = feature.properties?.name;
         if (!name) return;
+        const page: string = feature.properties?.wiki ?? name;
         poiLayerOf.set(name, layerDef.title);
         layer.bindTooltip(name, { direction: 'top' });
-        layer.on('click', () => void openPoi(name));
+        layer.on('click', () => void openPoi(name, page));
         entries.push({
           name,
           category: layerDef.title,
@@ -169,15 +171,10 @@ function readMoreLink(url: string | undefined): HTMLElement | string {
   return p;
 }
 
-function errorView(name: string, provider: ContentProvider, err: unknown): HTMLElement {
+function errorView(name: string, page: string, provider: ContentProvider, err: unknown): HTMLElement {
   const wrap = document.createElement('div');
   const p = document.createElement('p');
   p.textContent = `Couldn’t load the article for “${name}” (${err instanceof Error ? err.message : 'unknown error'}).`;
-  wrap.appendChild(p);
-  const url = provider.pageUrl(name);
-  if (url) {
-    const more = readMoreLink(url);
-    if (more instanceof HTMLElement) wrap.appendChild(more);
-  }
+  wrap.append(p, readMoreLink(provider.pageUrl(page)));
   return wrap;
 }

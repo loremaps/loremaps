@@ -1,5 +1,7 @@
 # build output
 dist/
+# local tile pyramids for testing (real tiles are hosted on GitHub Pages)
+public/tiles/
 # generated types
 .astro/
 # wrangler local state

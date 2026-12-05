@@ -37,7 +37,7 @@ content source. The Leaflet runtime (`src/lib/fantasy-map.ts`) is map-agnostic a
 consumes that shape.
 
 ```
-src/maps/          map registry: one MapDefinition per map (faerun, got)
+src/maps/          map registry: one MapDefinition per map (faerun, got, greyhawk)
 src/lib/           map runtime: raster coords, search, measure, grid, panel, scale, units
 src/lib/content/   pluggable content providers (MediaWiki adapter + sanitizer)
 public/data/       POI GeoJSON per map; Point coordinates are image pixels [x, y]
@@ -68,5 +68,14 @@ src/pages/         landing page + /maps/[id] generated from the registry
   [Forgotten Realms Wiki](https://forgottenrealms.fandom.com)
 - Known World map by [serMountainGoat](http://www.sermountaingoat.co.uk/) (CC-BY-NC-SA);
   lore from [A Wiki of Ice and Fire](https://awoiaf.westeros.org)
+- World of Greyhawk map by Darlene (TSR, 1980), from the hex-free
+  [Digital Darlene](https://batintheattic.blogspot.com/2021/12/happy-needfest-digital-darlene-greyhawk.html)
+  edition by Robert Conley & Zach Henderson (original elements CC-BY-NC-SA 4.0); lore from the
+  [Greyhawk Wiki](https://greyhawk.fandom.com), with links to the
+  [Great Library of Greyhawk](https://greyhawkonline.com/greyhawkwiki/) for places it lacks
+- LoreMaps is unofficial Fan Content permitted under the
+  [Fan Content Policy](https://company.wizards.com/en/legal/fancontentpolicy). Not approved/endorsed
+  by Wizards. Portions of the materials used are property of Wizards of the Coast. ©Wizards of the
+  Coast LLC.
 - Raster coordinate approach based on
   [leaflet-rastercoords](https://github.com/commenthol/leaflet-rastercoords) by commenthol

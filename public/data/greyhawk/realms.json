@@ -1,0 +1,708 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bandit Kingdoms"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6810.8,
+          2592.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bissel"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2933.7,
+          4631.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Blackmoor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4533.4,
+          302.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bone March"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9994.0,
+          3166.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Caliphate of Ekbir",
+        "wiki": "Ekbir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1105.2,
+          2353.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Celene"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4593.7,
+          5167.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "County of Sunndi",
+        "wiki": "Sunndi"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9398.1,
+          7170.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "County of Ulek"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4495.4,
+          6077.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "County of Urnst"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7101.9,
+          3935.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Duchy of Tenh"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7647.1,
+          2256.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Duchy of Ulek"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3973.4,
+          5556.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Duchy of Urnst"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6595.4,
+          4553.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Frost Barbarians"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9899.2,
+          1376.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gran March"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3332.2,
+          5115.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Grand Duchy of Geoff",
+        "wiki": "Geoff"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1905.2,
+          5276.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hold of Stonefist"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8509.6,
+          440.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hold of the Sea Princes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3632.7,
+          7660.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Horned Society"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5549.3,
+          2841.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ice Barbarians"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11836.6,
+          271.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Idee"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8282.6,
+          7033.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Iuz"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5028.0,
+          1872.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ket"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2567.3,
+          3501.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kingdom of Furyondy",
+        "wiki": "Furyondy"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5143.7,
+          3734.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kingdom of Keoland",
+        "wiki": "Keoland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3796.5,
+          6243.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kingdom of Nyrond",
+        "wiki": "Nyrond"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7800.1,
+          4027.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lordship of the Isles"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10213.2,
+          7982.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "North Province"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10789.2,
+          3745.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Onnwal"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7196.2,
+          6457.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Perrenland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2960.1,
+          2369.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Plains of the Paynims"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          884.0,
+          3929.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Prelacy of Almor",
+        "wiki": "Almor"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8896.9,
+          5036.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Principality of Ulek"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4988.2,
+          6274.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ratik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9927.2,
+          2611.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rovers of the Barrens"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6888.1,
+          1402.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sea Barons"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12334.3,
+          5512.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "See of Medegia",
+        "wiki": "Medegia"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10876.9,
+          6596.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shield Lands"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5967.4,
+          3336.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Snow Barbarians"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11485.4,
+          1219.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "South Province"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8456.3,
+          6204.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sterich"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2385.0,
+          6165.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sultanate of Zeif",
+        "wiki": "Zeif"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          431.1,
+          3002.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Great Kingdom",
+        "wiki": "Great Kingdom"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9967.9,
+          5390.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Pomarj",
+        "wiki": "Pomarj"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5877.8,
+          6257.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Scarlet Brotherhood",
+        "wiki": "Scarlet Brotherhood"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8622.5,
+          8962.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "The Yeomanry",
+        "wiki": "Yeomanry"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2867.7,
+          7056.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Theocracy of the Pale",
+        "wiki": "Pale"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8607.5,
+          2784.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tiger Nomads"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2059.2,
+          978.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tusmit"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1653.2,
+          2877.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ull"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          690.8,
+          4850.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Valley of the Mage"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1817.4,
+          4929.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Veluna"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3739.2,
+          4232.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Wild Coast"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5269.1,
+          5016.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Wolf Nomads"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3500.4,
+          1185.4
+        ]
+      }
+    }
+  ]
+}

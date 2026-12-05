@@ -1,0 +1,631 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Admundfort"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6117.3,
+          3845.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Asperdi",
+        "wiki": "Asperdi-Duxchan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12044.8,
+          4991.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chathold"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8798.7,
+          5593.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Chendl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4482.0,
+          3506.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dantredun"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4479.3,
+          713.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dorakaa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5217.0,
+          2390.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eastfair"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10281.4,
+          4160.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ekbir"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          770.6,
+          2551.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Enstad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4549.7,
+          5281.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Eru-Tovar"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4135.3,
+          1382.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Glot"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12404.4,
+          1496.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gorna"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2147.6,
+          5862.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gryrax"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4917.4,
+          6732.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Highfolk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3520.5,
+          3629.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hookhill"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3191.4,
+          4971.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Istivin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2417.4,
+          6284.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jurnre"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4378.8,
+          6318.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Krakenheim"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10218.2,
+          1206.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Leukish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6622.3,
+          4461.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lo Reltarma"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12345.5,
+          7631.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Loftwick"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2600.8,
+          7107.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lopolla",
+        "wiki": "Lopolla Province"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2069.5,
+          3591.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Marner"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9624.8,
+          2594.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mitrik"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3509.1,
+          4147.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Molag"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5519.5,
+          3094.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Monmurg"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4210.1,
+          7550.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Naerie"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8551.6,
+          7453.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nevond Nevnend"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7741.4,
+          2102.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Niole Dra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3788.2,
+          6092.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pitchfield"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9400.6,
+          7045.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Radigast City"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6726.4,
+          3800.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rauxes"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10526.8,
+          5492.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rel Astra"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11291.1,
+          6143.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rel Mord"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8036.1,
+          4756.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rookroost"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6989.4,
+          2460.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Scant"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6992.9,
+          6655.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Schwartzenbruin"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3245.4,
+          2677.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sefmur"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1464.3,
+          3263.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Souil"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12086.0,
+          1796.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Spinecastle"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9642.4,
+          3325.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Sulward"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10853.7,
+          7927.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tringlee"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4295.5,
+          5774.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ulakand"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          833.0,
+          4477.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Vlekstaad"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7942.1,
+          1421.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Wintershiven"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8276.2,
+          2700.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Yecha"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1525.4,
+          1415.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zeif"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          411.2,
+          2961.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Zelradton"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8329.2,
+          6629.3
+        ]
+      }
+    }
+  ]
+}

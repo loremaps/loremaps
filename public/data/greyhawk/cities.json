@@ -1,0 +1,148 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Atirr"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11385.5,
+          4021.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hardby"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5665.6,
+          4968.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hexpools"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8907.4,
+          6546.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jalpa"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9898.1,
+          5844.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nulbish"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9921.4,
+          6658.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Pontylver"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10455.3,
+          6843.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Port Toli"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4054.2,
+          7936.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Prymp"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8625.4,
+          6113.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Roland"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11470.5,
+          5150.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Veluna City"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3776.8,
+          4393.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Waybury"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3802.2,
+          5486.9
+        ]
+      }
+    }
+  ]
+}

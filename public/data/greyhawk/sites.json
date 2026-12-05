@@ -1,0 +1,190 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Castle Greyhawk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5655,
+          4405
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Expedition to the Barrier Peaks"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1560,
+          5180
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ghost Tower of Inverness",
+        "wiki": "The Ghost Tower of Inverness"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5950,
+          5200
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Glacial Rift of the Frost Giant Jarl"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1850,
+          6200
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hall of the Fire Giant King"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2650,
+          7950
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hommlet"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4673,
+          4815
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lost Caverns of Tsojcanth",
+        "wiki": "The Lost Caverns of Tsojcanth"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2650,
+          3150
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nulb"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4796,
+          4747
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Saltmarsh",
+        "wiki": "Ghosts of Saltmarsh"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4300,
+          7250
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Steading of the Hill Giant Chief"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2353,
+          6860
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Suderham"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5990,
+          6420
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Temple of Elemental Evil"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4821,
+          4782
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Tomb of Horrors"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9500,
+          7900
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "White Plume Mountain"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6420,
+          3230
+        ]
+      }
+    }
+  ]
+}

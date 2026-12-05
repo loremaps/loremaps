@@ -1,0 +1,986 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Antalotol",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          142.5,
+          3512.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Badwall",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5156.9,
+          5772.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bastro",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8054.6,
+          1036.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Beetu",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7368.4,
+          5201.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bellport",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10327.3,
+          3531.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Blue",
+        "walled": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6355.7,
+          6606.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Calbut",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8180.9,
+          1872.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ceshra",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1473.7,
+          3455.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Courwood",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4730.9,
+          5775.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Critwall",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5673.6,
+          3692.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Crockport",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4466.7,
+          3321.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cryllor",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3280.8,
+          6483.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Delaric",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10781.0,
+          4770.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Djekul",
+        "walled": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9600.8,
+          1867.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dullstrand",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10106.3,
+          7753.8
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Duxchan",
+        "walled": true,
+        "wiki": "Asperdi-Duxchan"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10262.2,
+          8440.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Edgefield",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9921.3,
+          4550.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ekul",
+        "walled": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9492.5,
+          8778.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Elredd",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5422.5,
+          5809.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Exag",
+        "walled": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2456.5,
+          2254.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Fax",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5237.1,
+          5551.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Flen",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2835.1,
+          6254.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Forgotten City",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          605.9,
+          9243.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Grabford",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5046.9,
+          3152.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gradsul",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4473.6,
+          6893.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Havenhill",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4998.6,
+          6578.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Highport",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5874.6,
+          6082.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hochoch",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2478.9,
+          5428.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Hokar",
+        "walled": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3613.2,
+          8007.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Innspa",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9222.3,
+          4730.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Johnsport",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10260.2,
+          3266.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Jotsplat",
+        "walled": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11509.9,
+          355.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kaport Bay",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10790.2,
+          3639.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kelten",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8892.0,
+          1070.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kester",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          494.0,
+          5284.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Knudje",
+        "walled": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11485.9,
+          1046.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Knurl",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9474.7,
+          4188.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Krestible",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2819.7,
+          2941.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kro Terlep",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8546.7,
+          8713.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Littleberg",
+        "walled": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4567.4,
+          4137.0
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Longspear",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3351.8,
+          6846.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Maure Castle",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6121.5,
+          4786.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mentrey",
+        "walled": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11043.1,
+          6696.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Midmeadow",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7829.8,
+          3456.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Mithat",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8280.5,
+          5155.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Molvar",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2576.8,
+          3413.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Narwell",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5161.1,
+          4997.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Nellix",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6825.2,
+          4772.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Oakenhart",
+        "walled": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12300.8,
+          5284.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ogburg",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8975.2,
+          3397.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Oldred",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8194.2,
+          5333.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ountsy",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11691.8,
+          5914.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Purmill",
+        "walled": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8473.9,
+          1480.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Ratikhill",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          9711.3,
+          2965.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Redspan",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7265.9,
+          2689.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Riftcrag",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          6894.1,
+          3127.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Rinloru",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11453.5,
+          4440.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Safeton",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5397.5,
+          5147.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Shiboleth",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3345.5,
+          5451.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Stoink",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7445.6,
+          3288.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Stoneheim",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5869.4,
+          6480.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Thornward",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          2927.8,
+          4278.6
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Torrich",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10082.6,
+          6249.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Traft",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3475.1,
+          2297.4
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Trigol",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7340.7,
+          4251.7
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Westkeep",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          3774.7,
+          7599.1
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Willip",
+        "walled": false
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5502.5,
+          4023.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Winetha",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11718.3,
+          4779.5
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Womtham",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          8357.4,
+          4331.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Woodwych",
+        "walled": true
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7312.4,
+          4746.1
+        ]
+      }
+    }
+  ]
+}

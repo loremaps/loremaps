@@ -10,8 +10,10 @@ export interface MapImageDef {
   width: number;
   /** Source image height in pixels. */
   height: number;
-  /** Base URL of a gdal2tiles-style XYZ pyramid; tiles at `{tilesUrl}/{z}/{x}/{y}.png`. */
+  /** Base URL of a gdal2tiles-style XYZ pyramid; tiles at `{tilesUrl}/{z}/{x}/{y}.{tileFormat}`. */
   tilesUrl: string;
+  /** Tile image file extension. Defaults to `png`. */
+  tileFormat?: 'png' | 'webp' | 'jpg';
   /** Real-world scale of the source image, used for distances, grids and the scale bar. */
   metersPerPixel: number;
   attribution?: string;
@@ -21,7 +23,11 @@ export interface PoiLayerDef {
   id: string;
   /** Label shown in the layer control. */
   title: string;
-  /** URL of a GeoJSON FeatureCollection of Points; coordinates are image pixels [x, y]. */
+  /**
+   * URL of a GeoJSON FeatureCollection of Points; coordinates are image pixels [x, y].
+   * Each feature needs a `name`; an optional `wiki` property overrides the
+   * article title looked up for it (the marker still shows `name`).
+   */
   dataUrl: string;
 }
 
@@ -37,6 +43,12 @@ export type ContentSourceDef =
       apiUrl: string;
       /** Wiki root, used to resolve relative links/images and for "read more" links. */
       baseUrl: string;
+      /**
+       * Page URL template on another site, offered when the article can't be
+       * loaded here (e.g. a more complete wiki without CORS). `{title}` is
+       * replaced by the URI-encoded title with spaces as underscores.
+       */
+      fallbackPageUrl?: string;
       attribution?: string;
     }
   | { type: 'none' };

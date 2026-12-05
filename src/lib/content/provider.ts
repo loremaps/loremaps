@@ -18,7 +18,7 @@ export interface PoiArticle {
  */
 export interface ContentProvider {
   attribution?: string;
-  /** Best-guess canonical URL for a title, usable even when `load` fails. */
+  /** Where to read about a title when `load` fails (may be another, more complete site). */
   pageUrl(title: string): string | undefined;
   load(title: string): Promise<PoiArticle>;
 }

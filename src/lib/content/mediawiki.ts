@@ -4,8 +4,11 @@ import { sanitizeWikiHtml } from './sanitize';
 interface MediaWikiSource {
   apiUrl: string;
   baseUrl: string;
+  fallbackPageUrl?: string;
   attribution?: string;
 }
+
+const pageSlug = (title: string) => encodeURIComponent(title.replace(/ /g, '_'));
 
 /**
  * Loads rendered article HTML from a MediaWiki `action=parse` endpoint.
@@ -20,7 +23,11 @@ export class MediaWikiProvider implements ContentProvider {
   }
 
   pageUrl(title: string): string {
-    return `${this.source.baseUrl}/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`;
+    return this.source.fallbackPageUrl?.replace('{title}', pageSlug(title)) ?? this.articleUrl(title);
+  }
+
+  private articleUrl(title: string): string {
+    return `${this.source.baseUrl}/wiki/${pageSlug(title)}`;
   }
 
   async load(title: string): Promise<PoiArticle> {
@@ -46,7 +53,7 @@ export class MediaWikiProvider implements ContentProvider {
     return {
       title: resolvedTitle,
       element: sanitizeWikiHtml(html, this.source.baseUrl),
-      externalUrl: this.pageUrl(resolvedTitle),
+      externalUrl: this.articleUrl(resolvedTitle),
     };
   }
 }

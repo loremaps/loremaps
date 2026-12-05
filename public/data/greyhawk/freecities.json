@@ -1,0 +1,57 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Dyvers"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5251.7,
+          4543.2
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Greyhawk"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5616.3,
+          4484.9
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Irongate"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          7737.8,
+          6892.3
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Verbobonc"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4571.5,
+          4780.7
+        ]
+      }
+    }
+  ]
+}

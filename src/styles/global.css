@@ -168,6 +168,12 @@ body.full-bleed {
   margin-top: 3rem;
 }
 
+.site-footer__legal {
+  max-width: 44rem;
+  margin: 0.6rem auto 0;
+  font-size: 0.75rem;
+}
+
 .site-footer .cookie-settings {
   appearance: none;
   border: 0;
