@@ -26,6 +26,13 @@ const analyticsConfigured = import.meta.env.PROD && Boolean(analyticsMeasurement
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
+    {/*
+      Verifies the old URL-prefix property https://loremaps.azurewebsites.net/ in
+      Search Console: that host 301s to this home page, and Google follows the
+      redirect for tag verification. Keep it, or the old property loses access.
+      (loremaps.net itself is verified separately by a DNS TXT record.)
+    */}
+    <meta name="google-site-verification" content="vLnuOvqA5QbTON-BQfpzCC0KX6ND7IxAEEUuFIgvSwQ" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
     <title>{title} · LoreMaps</title>
