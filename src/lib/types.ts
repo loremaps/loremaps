@@ -56,7 +56,13 @@ export type ContentSourceDef =
 export interface MapDefinition {
   /** URL slug: the map lives at /maps/{id}/ */
   id: string;
+  /** Short name used in the nav and on the landing-page card. */
   title: string;
+  /**
+   * Search-facing name: the page's <title> and <h1>. Lead with the phrase
+   * people actually search for (e.g. "Faerun Map", plain ASCII).
+   */
+  pageTitle: string;
   /** Short description shown on the landing page. */
   blurb: string;
   /** Landing page card image (path under /public). */

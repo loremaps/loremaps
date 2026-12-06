@@ -6,16 +6,21 @@ import CookieConsent from '../components/CookieConsent.astro';
 interface Props {
   title: string;
   description?: string;
+  /** Rendered as the page's <h1> in the site header. */
+  heading?: string;
   fullBleed?: boolean;
 }
 
 const {
   title,
   description = 'Interactive atlases for fantasy worlds — search, measure and explore the lore behind every place.',
+  heading,
   fullBleed = false,
 } = Astro.props;
 
 const currentPath = Astro.url.pathname;
+// Path only: ?theme=, ?mobile-app=, ?fbclid= etc. all consolidate onto the clean URL.
+const canonicalURL = new URL(currentPath, Astro.site);
 const analyticsMeasurementId = import.meta.env.PUBLIC_GA_MEASUREMENT_ID;
 const analyticsConfigured = import.meta.env.PROD && Boolean(analyticsMeasurementId);
 ---
@@ -26,6 +31,7 @@ const analyticsConfigured = import.meta.env.PROD && Boolean(analyticsMeasurement
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL.href} />
     {/*
       Verifies the old URL-prefix property https://loremaps.azurewebsites.net/ in
       Search Console: that host 301s to this home page, and Google follows the
@@ -88,6 +94,7 @@ const analyticsConfigured = import.meta.env.PROD && Boolean(analyticsMeasurement
           </svg>
         LoreMaps
       </a>
+      {heading && <h1 class="page-title">{heading}</h1>}
       <nav>
         {
           maps.map((m) => {

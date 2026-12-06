@@ -16,7 +16,7 @@ const { def } = Astro.props;
 const configJson = JSON.stringify(def).replace(/</g, '\\u003c');
 ---
 
-<Base title={def.title} description={def.blurb} fullBleed>
+<Base title={def.pageTitle} heading={def.pageTitle} description={def.blurb} fullBleed>
   <div class="map-shell">
     <div id="map"></div>
   </div>

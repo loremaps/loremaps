@@ -9,6 +9,7 @@ const layer = (id: string, title: string) => ({
 export const got: MapDefinition = {
   id: 'got',
   title: 'The Known World',
+  pageTitle: 'Game of Thrones Map',
   blurb:
     'Westeros and Essos from A Song of Ice and Fire, based on serMountainGoat’s speculative world map. Markers link to A Wiki of Ice and Fire.',
   cardImage: '/images/got.jpg',

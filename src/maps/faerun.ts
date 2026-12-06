@@ -9,6 +9,7 @@ const layer = (id: string, title: string) => ({
 export const faerun: MapDefinition = {
   id: 'faerun',
   title: 'Faerûn',
+  pageTitle: 'Faerun Map',
   blurb:
     'The heartland of the Forgotten Realms, from the Sword Coast to the Sea of Fallen Stars. Every marker links to the Forgotten Realms Wiki.',
   cardImage: '/images/faerun.jpg',

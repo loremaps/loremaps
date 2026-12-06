@@ -17,6 +17,7 @@ const layer = (id: string, title: string) => ({
 export const greyhawk: MapDefinition = {
   id: 'greyhawk',
   title: 'World of Greyhawk',
+  pageTitle: 'Greyhawk Map',
   blurb:
     'The Flanaess, home of D&D’s original campaign setting, on Darlene’s classic 1980 map. Markers link to the Greyhawk wikis.',
   cardImage: '/images/greyhawk.jpg',

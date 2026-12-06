@@ -60,6 +60,22 @@ a {
   color: var(--accent);
 }
 
+/* Takes only the room left on the brand's row (zero basis, capped at its own
+   width) and truncates, so it never adds a header row and shrinks the map. */
+.site-header .page-title {
+  flex: 1 1 0;
+  max-width: max-content;
+  margin: 0;
+  min-width: 0;
+  font-family: var(--serif);
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--muted);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
 .site-header nav {
   display: flex;
   align-items: center;
